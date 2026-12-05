@@ -3,12 +3,6 @@ import random
 import json
 import requests
 import streamlit as st
-
-# -------------------- CONFIGURE GEMINI API --------------------
-API_KEY = "AIzaSyAIMIBkUcbmcUDi0I4yH3nOOxhxsxFPnfM"  # 🔹 Replace with your Gemini API key
-MODEL = "gemini-1.5-flash"  # You can change model if needed
-API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
-
 # -------------------- Static Song Data (Fallback) --------------------
 songs = {
     "Happy": [
